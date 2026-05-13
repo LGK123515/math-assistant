@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高等数学辅助学习平台</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { DEFAULT: '#1a237e', light: '#5c6bc0', dark: '#0d1642' },
+                        accent: { DEFAULT: '#283593', light: '#7986cb' },
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+    <!-- Plotly -->
+    <script src="https://cdn.plot.ly/plotly-2.35.0.min.js"></script>
+    <!-- Vue 3 -->
+    <script src="https://unpkg.com/vue@3.5.13/dist/vue.global.prod.js"></script>
+    <!-- Vue Router -->
+    <script src="https://unpkg.com/vue-router@4.4.5/dist/vue-router.global.prod.js"></script>
+    <!-- 自定义样式 -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="min-h-screen">
+    <div id="app">
+        <navbar></navbar>
+        <main class="max-w-7xl mx-auto px-4 py-6">
+            <router-view></router-view>
+        </main>
+        <footer-bar></footer-bar>
+        <toast-container></toast-container>
+    </div>
+
+    <!-- 工具函数 -->
+    <script src="/js/utils.js?v=2?v=2"></script>
+    <!-- API 封装 -->
+    <script src="/js/api.js?v=2"></script>
+    <!-- 全局状态 -->
+    <script src="/js/store.js?v=2"></script>
+    <!-- 基础组件 -->
+    <script src="/js/components/LoadingSpinner.js?v=2"></script>
+    <script src="/js/components/Toast.js?v=2"></script>
+    <script src="/js/components/Modal.js?v=2"></script>
+    <script src="/js/components/NavBar.js?v=2"></script>
+    <script src="/js/components/Footer.js?v=2"></script>
+    <script src="/js/components/FormulaInput.js?v=2"></script>
+    <script src="/js/components/StepDisplay.js?v=2"></script>
+    <script src="/js/components/PlotViewer.js?v=2"></script>
+    <script src="/js/components/MathKeyboard.js?v=2"></script>
+    <!-- 页面组件 -->
+    <script src="/js/pages/HomePage.js?v=2"></script>
+    <script src="/js/pages/LimitPage.js?v=2"></script>
+    <script src="/js/pages/DerivativePage.js?v=2"></script>
+    <script src="/js/pages/IntegralPage.js?v=2"></script>
+    <script src="/js/pages/SeriesPage.js?v=2"></script>
+    <script src="/js/pages/ODEPage.js?v=2"></script>
+    <script src="/js/pages/PlotPage.js?v=2"></script>
+    <script src="/js/pages/FormulaPage.js?v=2"></script>
+    <script src="/js/pages/NotebookPage.js?v=2"></script>
+    <script src="/js/pages/SettingsPage.js?v=2"></script>
+    <!-- 路由配置 -->
+    <script src="/js/router.js?v=2"></script>
+    <!-- Vue 应用入口 -->
+    <script src="/js/app.js?v=2"></script>
+</body>
+</html>
